@@ -4,7 +4,7 @@ const movies = [
     category: "Animation",
     year: "2008",
     poster: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Big_buck_bunny_poster_big.jpg",
-    download: "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+    download: "https://download.blender.org/demo/movies/BBB/bbb_sunflower_1080p_30fps_normal.mp4.zip"
   }
 ];
 
