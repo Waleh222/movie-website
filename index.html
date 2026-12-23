@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MovieVault</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1 class="logo">Movie<span>Vault</span></h1>
+    <input type="search" id="search"
+      placeholder="Search movies...">
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to MovieVault</h2>
+    <p>Explore our movie collection.</p>
+  </section>
+
+  <main>
+    <h2>Movie Library</h2>
+
+    <div class="categories">
+      <button data-category="All">All</button>
+      <button data-category="Action">Action</button>
+      <button data-category="Adventure">Adventure</button>
+      <button data-category="Animation">Animation</button>
+    </div>
+
+    <div id="movie-grid"></div>
+    <p id="empty" hidden>No movies found.</p>
+  </main>
+
+  <footer>
+    <p>MovieVault &copy; 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
